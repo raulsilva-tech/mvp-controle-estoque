@@ -1,1 +1,3 @@
-export const environment = { apiUrl: 'http://localhost:8000' };
+export const environment = {
+  apiUrl: 'https://mvp-controle-estoque-api.onrender.com'
+};
